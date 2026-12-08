@@ -1,4 +1,4 @@
-﻿/*
+/*
  * 橘瓣 OrangeChat
  * 衍生自 RikkaHub (https://github.com/rikkahub/rikkahub)，原作者 RE
  * 本项目基于 GNU AGPL v3 开源，详见根目录 LICENSE 文件
@@ -10,7 +10,7 @@ package me.rerere.tts.controller
  * Split long text into speakable chunks with basic punctuation-aware grouping.
  */
 class TextChunker(
-    private val maxChunkLength: Int = 150
+    private val maxChunkLength: Int = 5000
 ) {
     fun split(text: String): List<TtsChunk> {
         if (text.isBlank()) return emptyList()
@@ -48,4 +48,3 @@ data class TtsChunk(
     val index: Int,
     val text: String
 )
-
